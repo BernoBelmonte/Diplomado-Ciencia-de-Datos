@@ -1,0 +1,444 @@
+{
+  "notebook": "notebooks/04_comparacion_resultados.ipynb",
+  "etapa": "6. Comparación e interpretación de resultados",
+  "fecha_utc": "20261117T235225Z",
+  "registros_usados": [
+    "resultados/01_exploracion_20261117T231900Z_registro.json",
+    "resultados/02_red_neuronal_mlp_20261117T232452Z_registro.json",
+    "resultados/03_experimentacion_mlp_20261117T233208Z_registro.json"
+  ],
+  "dataset_sha256": "69b8ac63cd1ff7de573a11610ce19bfe2b579ec83299ca1a158a4da2f337da01",
+  "versiones": {
+    "python": "3.14.10",
+    "tensorflow": "2.22.0-rc0",
+    "keras": "3.16.0.dev2026102903",
+    "scikit-learn": "1.9.1"
+  },
+  "dispositivo": "CPU",
+  "bootstrap": {
+    "remuestras": 2000,
+    "semilla": 42,
+    "nivel": 0.95,
+    "tipo": "percentil, pareado"
+  },
+  "umbrales": {
+    "MLP inicial (02)": 0.13569,
+    "MLP final (03, F)": 0.16729,
+    "LR + log1p": 0.18296
+  },
+  "verificacion_max_dif": 9.96785165618963e-06,
+  "tasa_base_prueba": 0.18667,
+  "metricas_prueba_ic95": [
+    {
+      "modelo": "MLP inicial (02)",
+      "métrica": "roc_auc",
+      "estimación": 0.62069,
+      "ic95_inf": 0.58747,
+      "ic95_sup": 0.65504
+    },
+    {
+      "modelo": "MLP inicial (02)",
+      "métrica": "pr_auc",
+      "estimación": 0.274,
+      "ic95_inf": 0.23896,
+      "ic95_sup": 0.3227
+    },
+    {
+      "modelo": "MLP inicial (02)",
+      "métrica": "brier",
+      "estimación": 0.1491,
+      "ic95_inf": 0.13735,
+      "ic95_sup": 0.16054
+    },
+    {
+      "modelo": "MLP inicial (02)",
+      "métrica": "f1",
+      "estimación": 0.35194,
+      "ic95_inf": 0.31902,
+      "ic95_sup": 0.38586
+    },
+    {
+      "modelo": "MLP inicial (02)",
+      "métrica": "precision",
+      "estimación": 0.23795,
+      "ic95_inf": 0.21108,
+      "ic95_sup": 0.2662
+    },
+    {
+      "modelo": "MLP inicial (02)",
+      "métrica": "recall",
+      "estimación": 0.6756,
+      "ic95_inf": 0.625,
+      "ic95_sup": 0.72727
+    },
+    {
+      "modelo": "MLP inicial (02)",
+      "métrica": "tasa_top10",
+      "estimación": 0.33333,
+      "ic95_inf": 0.26667,
+      "ic95_sup": 0.40556
+    },
+    {
+      "modelo": "MLP inicial (02)",
+      "métrica": "tasa_top20",
+      "estimación": 0.28333,
+      "ic95_inf": 0.23889,
+      "ic95_sup": 0.33056
+    },
+    {
+      "modelo": "MLP final (03, F)",
+      "métrica": "roc_auc",
+      "estimación": 0.65015,
+      "ic95_inf": 0.61999,
+      "ic95_sup": 0.68246
+    },
+    {
+      "modelo": "MLP final (03, F)",
+      "métrica": "pr_auc",
+      "estimación": 0.31892,
+      "ic95_inf": 0.27517,
+      "ic95_sup": 0.3695
+    },
+    {
+      "modelo": "MLP final (03, F)",
+      "métrica": "brier",
+      "estimación": 0.14483,
+      "ic95_inf": 0.13348,
+      "ic95_sup": 0.15605
+    },
+    {
+      "modelo": "MLP final (03, F)",
+      "métrica": "f1",
+      "estimación": 0.35972,
+      "ic95_inf": 0.32521,
+      "ic95_sup": 0.39452
+    },
+    {
+      "modelo": "MLP final (03, F)",
+      "métrica": "precision",
+      "estimación": 0.25303,
+      "ic95_inf": 0.22437,
+      "ic95_sup": 0.28323
+    },
+    {
+      "modelo": "MLP final (03, F)",
+      "métrica": "recall",
+      "estimación": 0.62202,
+      "ic95_inf": 0.57006,
+      "ic95_sup": 0.67449
+    },
+    {
+      "modelo": "MLP final (03, F)",
+      "métrica": "tasa_top10",
+      "estimación": 0.35556,
+      "ic95_inf": 0.29444,
+      "ic95_sup": 0.43333
+    },
+    {
+      "modelo": "MLP final (03, F)",
+      "métrica": "tasa_top20",
+      "estimación": 0.30556,
+      "ic95_inf": 0.26111,
+      "ic95_sup": 0.35278
+    },
+    {
+      "modelo": "LR + log1p",
+      "métrica": "roc_auc",
+      "estimación": 0.66368,
+      "ic95_inf": 0.63424,
+      "ic95_sup": 0.69582
+    },
+    {
+      "modelo": "LR + log1p",
+      "métrica": "pr_auc",
+      "estimación": 0.3043,
+      "ic95_inf": 0.26639,
+      "ic95_sup": 0.3554
+    },
+    {
+      "modelo": "LR + log1p",
+      "métrica": "brier",
+      "estimación": 0.14409,
+      "ic95_inf": 0.13327,
+      "ic95_sup": 0.15481
+    },
+    {
+      "modelo": "LR + log1p",
+      "métrica": "f1",
+      "estimación": 0.36069,
+      "ic95_inf": 0.32595,
+      "ic95_sup": 0.39671
+    },
+    {
+      "modelo": "LR + log1p",
+      "métrica": "precision",
+      "estimación": 0.25873,
+      "ic95_inf": 0.23011,
+      "ic95_sup": 0.29063
+    },
+    {
+      "modelo": "LR + log1p",
+      "métrica": "recall",
+      "estimación": 0.59524,
+      "ic95_inf": 0.54335,
+      "ic95_sup": 0.64584
+    },
+    {
+      "modelo": "LR + log1p",
+      "métrica": "tasa_top10",
+      "estimación": 0.35556,
+      "ic95_inf": 0.27778,
+      "ic95_sup": 0.42222
+    },
+    {
+      "modelo": "LR + log1p",
+      "métrica": "tasa_top20",
+      "estimación": 0.325,
+      "ic95_inf": 0.27778,
+      "ic95_sup": 0.37778
+    }
+  ],
+  "diferencias_pareadas": [
+    {
+      "comparación": "MLP final (03, F) − LR + log1p",
+      "métrica": "roc_auc",
+      "diferencia": -0.01353,
+      "ic95_inf": -0.02455,
+      "ic95_sup": -0.00165,
+      "incluye_0": false,
+      "prop_primero_mejor": 0.017
+    },
+    {
+      "comparación": "MLP final (03, F) − LR + log1p",
+      "métrica": "pr_auc",
+      "diferencia": 0.01462,
+      "ic95_inf": -0.00584,
+      "ic95_sup": 0.03386,
+      "incluye_0": true,
+      "prop_primero_mejor": 0.9115
+    },
+    {
+      "comparación": "MLP final (03, F) − LR + log1p",
+      "métrica": "brier",
+      "diferencia": 0.00074,
+      "ic95_inf": -0.00058,
+      "ic95_sup": 0.00195,
+      "incluye_0": true,
+      "prop_primero_mejor": 0.1245
+    },
+    {
+      "comparación": "MLP final (03, F) − LR + log1p",
+      "métrica": "f1",
+      "diferencia": -0.00096,
+      "ic95_inf": -0.01921,
+      "ic95_sup": 0.01812,
+      "incluye_0": true,
+      "prop_primero_mejor": 0.4645
+    },
+    {
+      "comparación": "MLP final (03, F) − LR + log1p",
+      "métrica": "precision",
+      "diferencia": -0.00571,
+      "ic95_inf": -0.0188,
+      "ic95_sup": 0.00773,
+      "incluye_0": true,
+      "prop_primero_mejor": 0.1925
+    },
+    {
+      "comparación": "MLP final (03, F) − LR + log1p",
+      "métrica": "recall",
+      "diferencia": 0.02679,
+      "ic95_inf": -0.00592,
+      "ic95_sup": 0.06269,
+      "incluye_0": true,
+      "prop_primero_mejor": 0.9255
+    },
+    {
+      "comparación": "MLP final (03, F) − LR + log1p",
+      "métrica": "tasa_top10",
+      "diferencia": 0.0,
+      "ic95_inf": -0.03889,
+      "ic95_sup": 0.06111,
+      "incluye_0": true,
+      "prop_primero_mejor": 0.622
+    },
+    {
+      "comparación": "MLP final (03, F) − LR + log1p",
+      "métrica": "tasa_top20",
+      "diferencia": -0.01944,
+      "ic95_inf": -0.04729,
+      "ic95_sup": 0.00556,
+      "incluye_0": true,
+      "prop_primero_mejor": 0.055
+    },
+    {
+      "comparación": "MLP final (03, F) − MLP inicial (02)",
+      "métrica": "roc_auc",
+      "diferencia": 0.02946,
+      "ic95_inf": 0.00826,
+      "ic95_sup": 0.05092,
+      "incluye_0": false,
+      "prop_primero_mejor": 0.9985
+    },
+    {
+      "comparación": "MLP final (03, F) − MLP inicial (02)",
+      "métrica": "pr_auc",
+      "diferencia": 0.04492,
+      "ic95_inf": 0.01556,
+      "ic95_sup": 0.07331,
+      "incluye_0": false,
+      "prop_primero_mejor": 0.999
+    },
+    {
+      "comparación": "MLP final (03, F) − MLP inicial (02)",
+      "métrica": "brier",
+      "diferencia": -0.00427,
+      "ic95_inf": -0.00687,
+      "ic95_sup": -0.00166,
+      "incluye_0": false,
+      "prop_primero_mejor": 1.0
+    },
+    {
+      "comparación": "MLP final (03, F) − MLP inicial (02)",
+      "métrica": "f1",
+      "diferencia": 0.00779,
+      "ic95_inf": -0.01553,
+      "ic95_sup": 0.03096,
+      "incluye_0": true,
+      "prop_primero_mejor": 0.734
+    },
+    {
+      "comparación": "MLP final (03, F) − MLP inicial (02)",
+      "métrica": "precision",
+      "diferencia": 0.01508,
+      "ic95_inf": -0.00081,
+      "ic95_sup": 0.03149,
+      "incluye_0": true,
+      "prop_primero_mejor": 0.968
+    },
+    {
+      "comparación": "MLP final (03, F) − MLP inicial (02)",
+      "métrica": "recall",
+      "diferencia": -0.05357,
+      "ic95_inf": -0.09972,
+      "ic95_sup": -0.00859,
+      "incluye_0": false,
+      "prop_primero_mejor": 0.006
+    },
+    {
+      "comparación": "MLP final (03, F) − MLP inicial (02)",
+      "métrica": "tasa_top10",
+      "diferencia": 0.02222,
+      "ic95_inf": -0.03889,
+      "ic95_sup": 0.08333,
+      "incluye_0": true,
+      "prop_primero_mejor": 0.737
+    },
+    {
+      "comparación": "MLP final (03, F) − MLP inicial (02)",
+      "métrica": "tasa_top20",
+      "diferencia": 0.02222,
+      "ic95_inf": -0.01667,
+      "ic95_sup": 0.05833,
+      "incluye_0": true,
+      "prop_primero_mejor": 0.8565
+    },
+    {
+      "comparación": "LR + log1p − MLP inicial (02)",
+      "métrica": "roc_auc",
+      "diferencia": 0.04299,
+      "ic95_inf": 0.01778,
+      "ic95_sup": 0.06791,
+      "incluye_0": false,
+      "prop_primero_mejor": 0.9985
+    },
+    {
+      "comparación": "LR + log1p − MLP inicial (02)",
+      "métrica": "pr_auc",
+      "diferencia": 0.0303,
+      "ic95_inf": 0.00089,
+      "ic95_sup": 0.06117,
+      "incluye_0": false,
+      "prop_primero_mejor": 0.9775
+    },
+    {
+      "comparación": "LR + log1p − MLP inicial (02)",
+      "métrica": "brier",
+      "diferencia": -0.00501,
+      "ic95_inf": -0.00803,
+      "ic95_sup": -0.00205,
+      "incluye_0": false,
+      "prop_primero_mejor": 0.9995
+    },
+    {
+      "comparación": "LR + log1p − MLP inicial (02)",
+      "métrica": "f1",
+      "diferencia": 0.00875,
+      "ic95_inf": -0.01683,
+      "ic95_sup": 0.03358,
+      "incluye_0": true,
+      "prop_primero_mejor": 0.7385
+    },
+    {
+      "comparación": "LR + log1p − MLP inicial (02)",
+      "métrica": "precision",
+      "diferencia": 0.02079,
+      "ic95_inf": 0.00221,
+      "ic95_sup": 0.03886,
+      "incluye_0": false,
+      "prop_primero_mejor": 0.9855
+    },
+    {
+      "comparación": "LR + log1p − MLP inicial (02)",
+      "métrica": "recall",
+      "diferencia": -0.08036,
+      "ic95_inf": -0.13203,
+      "ic95_sup": -0.03161,
+      "incluye_0": false,
+      "prop_primero_mejor": 0.0005
+    },
+    {
+      "comparación": "LR + log1p − MLP inicial (02)",
+      "métrica": "tasa_top10",
+      "diferencia": 0.02222,
+      "ic95_inf": -0.05014,
+      "ic95_sup": 0.07778,
+      "incluye_0": true,
+      "prop_primero_mejor": 0.62
+    },
+    {
+      "comparación": "LR + log1p − MLP inicial (02)",
+      "métrica": "tasa_top20",
+      "diferencia": 0.04167,
+      "ic95_inf": 0.00278,
+      "ic95_sup": 0.08062,
+      "incluye_0": false,
+      "prop_primero_mejor": 0.977
+    }
+  ],
+  "ganancia_acumulada": {
+    "MLP inicial (02)": {
+      "10 %": 0.17857,
+      "20 %": 0.30357,
+      "30 %": 0.4256,
+      "50 %": 0.64583
+    },
+    "MLP final (03, F)": {
+      "10 %": 0.19048,
+      "20 %": 0.32738,
+      "30 %": 0.44048,
+      "50 %": 0.66667
+    },
+    "LR + log1p": {
+      "10 %": 0.19048,
+      "20 %": 0.34821,
+      "30 %": 0.46429,
+      "50 %": 0.68155
+    }
+  },
+  "graficas": [
+    "resultados/graficas/04_comparacion_resultados_20261117T235225Z_intervalos_confianza.png",
+    "resultados/graficas/04_comparacion_resultados_20261117T235225Z_diferencias_mlp_lr.png",
+    "resultados/graficas/04_comparacion_resultados_20261117T235225Z_ganancia_acumulada.png"
+  ]
+}
